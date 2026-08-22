@@ -1,0 +1,104 @@
+AUDITORIA QA GLOBAL - CONSOLIDAÇÃO MESTRE GERSTING - CAPÍTULOS 1-9
+===================================================================
+
+ARQUIVOS FINAIS
+- Gersting_Colecao_Mestre_Capitulos1-9_Consolidado_Auditado.pdf
+- Gersting_Colecao_Mestre_Capitulos1-9_Consolidado_Auditado.html
+- Gersting_Colecao_Mestre_Inventario.csv
+- Gersting_Colecao_Mestre_README.txt
+- Gersting_Colecao_Mestre_Capitulos1-9.zip
+- Gersting_Colecao_Mestre_SHA256.txt
+
+INVENTÁRIO GLOBAL
+- Exercícios regulares: 2084
+- AUTOTESTE: 215
+- NO COMPUTADOR: 85
+- Total de unidades: 2384
+- Páginas dos nove capítulos: 1623
+- Front matter mestre: 10
+- Páginas do PDF mestre: 1633
+
+POR CAPÍTULO
+- Capítulo 1: regular=240; auto=30; no_comp=6; total=276; páginas=258; bookmarks_fonte=0; U+FFFD=0; NUL=9; fora_página=0; HTML_file_refs=0; HTML_ids_duplicados_nomes=56
+- Capítulo 2: regular=241; auto=20; no_comp=7; total=268; páginas=193; bookmarks_fonte=302; U+FFFD=0; NUL=0; fora_página=0; HTML_file_refs=0; HTML_ids_duplicados_nomes=0
+- Capítulo 3: regular=176; auto=15; no_comp=9; total=200; páginas=153; bookmarks_fonte=6; U+FFFD=0; NUL=0; fora_página=0; HTML_file_refs=0; HTML_ids_duplicados_nomes=0
+- Capítulo 4: regular=444; auto=30; no_comp=13; total=487; páginas=279; bookmarks_fonte=433; U+FFFD=0; NUL=0; fora_página=0; HTML_file_refs=0; HTML_ids_duplicados_nomes=0
+- Capítulo 5: regular=331; auto=35; no_comp=18; total=384; páginas=231; bookmarks_fonte=430; U+FFFD=0; NUL=0; fora_página=0; HTML_file_refs=0; HTML_ids_duplicados_nomes=1
+- Capítulo 6: regular=186; auto=20; no_comp=7; total=213; páginas=159; bookmarks_fonte=230; U+FFFD=0; NUL=0; fora_página=0; HTML_file_refs=0; HTML_ids_duplicados_nomes=1
+- Capítulo 7: regular=161; auto=25; no_comp=8; total=194; páginas=143; bookmarks_fonte=234; U+FFFD=0; NUL=0; fora_página=0; HTML_file_refs=0; HTML_ids_duplicados_nomes=0
+- Capítulo 8: regular=98; auto=15; no_comp=4; total=117; páginas=85; bookmarks_fonte=155; U+FFFD=0; NUL=0; fora_página=0; HTML_file_refs=0; HTML_ids_duplicados_nomes=0
+- Capítulo 9: regular=207; auto=25; no_comp=13; total=245; páginas=122; bookmarks_fonte=306; U+FFFD=0; NUL=0; fora_página=0; HTML_file_refs=0; HTML_ids_duplicados_nomes=0
+
+PDF MESTRE
+- Páginas: 1633
+- A4: {(595.3, 841.9): 1633}
+- Bookmarks/TOC: 2122
+- U+FFFD: 0
+- NUL: 9 (herdados do Capítulo 1)
+- Blocos fora das páginas: 0
+- Criptografado: False
+
+TRANSIÇÕES DE CAPÍTULOS
+- Capítulo 1: páginas mestre 11-268; primeira página contém: JUDITH L. GERSTING — FUNDAMENTOS MATEMÁTICOS PARA A CIÊNCIA DA COMPUTAÇÃO CAPÍTULO 1 — LÓGICA FORMAL Questionário consolidado, resolvido e auditado Seções 1.1–1.6 + Autoteste + No 
+- Capítulo 2: páginas mestre 269-461; primeira página contém: FUNDAMENTOS MATEMÁTICOS PARA A CIÊNCIA DA COMPUTAÇÃO Capítulo 2 Demonstrações, Indução e Teoria dos Números Questionário-resposta consolidado e auditado Conteúdo reunido: Seções 2.
+- Capítulo 3: páginas mestre 462-614; primeira página contém: FUNDAMENTOS MATEMÁTICOS PARA A CIÊNCIA DA COMPUTAÇÃO CAPÍTULO 3 COMPLETO Recursividade, Relações de Recorrência e Análise de Algoritmos Consolidado e auditado Seção 3.1: 88 exercíc
+- Capítulo 4: páginas mestre 615-893; primeira página contém: FUNDAMENTOS MATEMÁTICOS PARA A CIÊNCIA DA COMPUTAÇÃO CAPÍTULO 4 - CONSOLIDADO Conjuntos, Combinatória e Probabilidade Seções 4.1-4.6 + AUTOTESTE + NO COMPUTADOR Autora-base: Judith
+- Capítulo 5: páginas mestre 894-1124; primeira página contém: FUNDAMENTOS MATEMÁTICOS PARA A CIÊNCIA DA COMPUTAÇÃO CAPÍTULO 5 - CONSOLIDADO Relações, Funções e Matrizes Seções 5.1-5.7 + REVISÃO + AUTOTESTE + NO COMPUTADOR Autora-base: Judith 
+- Capítulo 6: páginas mestre 1125-1283; primeira página contém: FUNDAMENTOS MATEMÁTICOS PARA A CIÊNCIA DA COMPUTAÇÃO Capítulo 6 - Grafos e Árvores Volume Consolidado, Integral e Auditado Conteúdo reunido: Seções 6.1, 6.2, 6.3 e 6.4 + Revisão + 
+- Capítulo 7: páginas mestre 1284-1426; primeira página contém: 1 FUNDAMENTOS MATEMÁTICOS PARA A CIÊNCIA DA COMPUTAÇÃO Capítulo 7 - Algoritmos para Grafos Volume Consolidado, Integral e Auditado Conteúdo reunido: Seções 7.1, 7.2, 7.3, 7.4 e 7.5
+- Capítulo 8: páginas mestre 1427-1511; primeira página contém: 1 FUNDAMENTOS MATEMATICOS PARA A CIENCIA DA COMPUTACAO Capítulo 8 - Álgebra de Boole e Lógica Computacional Volume Consolidado, Integral e Auditado Conteúdo reunido: Seções 8.1, 8.
+- Capítulo 9: páginas mestre 1512-1633; primeira página contém: FUNDAMENTOS MATEMÁTICOS PARA A CIÊNCIA DA COMPUTAÇÃO CAPÍTULO 9 COMPLETO Modelagem Aritmética, Computação e Linguagens Consolidado integral e auditado • Seção 9.1 - Estruturas Algé
+
+AUDITORIA HTML MESTRE
+- Tamanho: 11798329 bytes
+- file://: 1
+- U+FFFD: 0
+- IDs no documento-pai: 9
+- IDs duplicados no documento-pai: 0
+- Capítulos incorporados via iframe srcdoc: 9/9
+
+ACHADOS TÉCNICOS
+1. O Capítulo 1 não possuía bookmarks no PDF-fonte; o PDF mestre cria bookmarks manuais para suas seções e o bloco final.
+2. O Capítulo 1 contém 9 caracteres NUL na camada de extração textual, em quatro páginas, ligados a símbolos decorativos. U+FFFD permanece 0.
+3. Os HTMLs-fonte dos Capítulos 1, 5 e 6 contêm alguns nomes de ID duplicados. O HTML mestre isola cada capítulo em srcdoc, evitando colisões entre capítulos.
+4. Todos os nove PDFs-fonte usam A4 e não têm blocos textuais fora dos limites.
+
+RESULTADO
+- Consolidação mestre estruturalmente completa.
+- 9/9 capítulos presentes e em ordem.
+- 2384/2384 unidades contabilizadas.
+- 1633 páginas finais esperadas e presentes.
+- Registro da renderização visual final apresentado abaixo.
+
+RENDERIZAÇÃO VISUAL FINAL
+- PDF mestre renderizado integralmente em 9 faixas contíguas, totalizando 1633/1633 páginas, com PDFium a 72 dpi.
+- Cobertura das faixas renderizadas: 1-400, 401-600, 601-800, 801-1000, 1001-1200, 1201-1300, 1301-1400, 1401-1600 e 1601-1633.
+- Front matter mestre: páginas 1-10 inspecionadas em folha de contato; capa, tabela de inventário, índice, tabelas de auditoria e manifesto sem cortes ou sobreposições.
+- Transições de capítulos inspecionadas: 10/11, 268/269, 461/462, 614/615, 893/894, 1124/1125, 1283/1284, 1426/1427 e 1511/1512; encerramento 1632/1633 também inspecionado.
+- Amostragem distribuída: páginas de todo o volume em intervalos de 25 páginas foram reunidas em quatro folhas de contato e inspecionadas.
+- Capítulo 1 / caracteres NUL: páginas mestre 15, 19, 38 e 39, que contêm os 9 NUL na camada de extração textual, foram inspecionadas juntamente com páginas vizinhas. Os NUL correspondem a separadores/símbolos legados e não aparecem como quadrados pretos, glifos quebrados ou defeitos de diagramação.
+- Resultado visual: nenhum corte relevante, sobreposição, quadrado preto ou glifo quebrado foi observado nas páginas de abertura, transições, páginas críticas e amostra distribuída.
+
+VALIDAÇÃO FINAL DO PDF MESTRE
+- Páginas: 1633/1633.
+- Dimensão de todas as páginas: 595,3 x 841,9 pt (A4).
+- Bookmarks/TOC: 2122.
+- U+FFFD: 0.
+- NUL na camada textual: 9, todos herdados do Capítulo 1 e visualmente benignos.
+- Blocos textuais fora dos limites: 0.
+- Criptografado: False.
+- Preflight: Openable=True; Likely scanned=False; XFA=False.
+
+VALIDAÇÃO FINAL DO HTML MESTRE
+- Tamanho: 11798329 bytes.
+- Capítulos incorporados: 9/9 via iframe srcdoc, isolando CSS e IDs legados.
+- IDs no documento-pai: sem duplicações.
+- Atributos href/src iniciados por file://: 0.
+- A expressão textual "file://" ocorre uma vez apenas na documentação, na frase que declara a inexistência dessas referências; não é uma URL nem um atributo de navegação.
+- U+FFFD: 0.
+
+STATUS FINAL
+- APROVADO para entrega como Consolidação Mestre dos Capítulos 1-9.
+- Cobertura quantitativa: 2084/2084 exercícios regulares + 215/215 AUTOTESTE + 85/85 NO COMPUTADOR = 2384/2384 unidades.
+- Nove capítulos presentes, ordenados e preservados.
+- Auditorias locais e achados matemáticos/editoriais permanecem incorporados nos capítulos de origem.

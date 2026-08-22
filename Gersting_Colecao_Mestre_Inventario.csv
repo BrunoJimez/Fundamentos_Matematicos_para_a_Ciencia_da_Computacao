@@ -1,0 +1,63 @@
+﻿tipo;capitulo;secao;titulo;exercicios_regulares;autoteste;no_computador;total_unidades;paginas_pdf;pagina_inicio_mestre;pagina_fim_mestre
+capitulo;1;;Lógica Formal;240;30;6;276;258;11;268
+secao;1;1.1;Proposições, Representações Simbólicas e Tautologias;64;;;;;14;
+secao;1;1.2;Lógica Proposicional;56;;;;;80;
+secao;1;1.3;Quantificadores, Predicados e Validade;38;;;;;130;
+secao;1;1.4;Lógica de Predicados;44;;;;;159;
+secao;1;1.5;Programação Lógica (Prolog);22;;;;;198;
+secao;1;1.6;Demonstração de Correção;16;;;;;217;
+bloco_final;1;;Revisão + AUTOTESTE + NO COMPUTADOR;;30;6;36;;232;
+capitulo;2;;Demonstrações, Indução e Teoria dos Números;241;20;7;268;193;269;461
+secao;2;2.1;Técnicas de Demonstração;76;;;;;271;
+secao;2;2.2;Indução;84;;;;;317;
+secao;2;2.3;Mais sobre Demonstração de Correção;28;;;;;376;
+secao;2;2.4;Teoria dos Números;53;;;;;400;
+bloco_final;2;;Revisão + AUTOTESTE + NO COMPUTADOR;;20;7;27;;441;
+capitulo;3;;Recursividade, Relações de Recorrência e Análise de Algoritmos;176;15;9;200;153;462;614
+secao;3;3.1;Definições Recorrentes;88;;;;;464;
+secao;3;3.2;Relações de Recorrência;48;;;;;527;
+secao;3;3.3;Análise de Algoritmos;40;;;;;562;
+bloco_final;3;;Revisão + AUTOTESTE + NO COMPUTADOR;;15;9;24;;593;
+capitulo;4;;Conjuntos, Combinatória e Probabilidade;444;30;13;487;279;615;893
+secao;4;4.1;Conjuntos;107;;;;;617;
+secao;4;4.2;Contagem;76;;;;;679;
+secao;4;4.3;"Inclusão e Exclusão; Casas de Pombo";27;;;;;730;
+secao;4;4.4;Permutações e Combinações;108;;;;;751;
+secao;4;4.5;O Teorema Binomial;24;;;;;789;
+secao;4;4.6;Probabilidade;102;;;;;806;
+bloco_final;4;;Revisão + AUTOTESTE + NO COMPUTADOR;;30;13;43;;863;
+capitulo;5;;Relações, Funções e Matrizes;331;35;18;384;231;894;1124
+secao;5;5.1;Relações;76;;;;;896;
+secao;5;5.2;Ordenação Topológica;16;;;;;944;
+secao;5;5.3;Relações e Bancos de Dados;36;;;;;958;
+secao;5;5.4;Funções;78;;;;;984;
+secao;5;5.5;Ordem de Grandeza;28;;;;;1023;
+secao;5;5.6;A Poderosa Função Mod;41;;;;;1040;
+secao;5;5.7;Matrizes;56;;;;;1064;
+bloco_final;5;;Revisão + AUTOTESTE + NO COMPUTADOR;;35;18;53;;1100;
+capitulo;6;;Grafos e Árvores;186;20;7;213;159;1125;1283
+secao;6;6.1;Grafos e suas Representações;86;;;;;1128;
+secao;6;6.2;Árvores e suas Representações;57;;;;;1186;
+secao;6;6.3;Árvores de Decisão;23;;;;;1226;
+secao;6;6.4;Códigos de Huffman;20;;;;;1248;
+bloco_final;6;;Revisão + AUTOTESTE + NO COMPUTADOR;;20;7;27;;1266;
+capitulo;7;;Algoritmos para Grafos;161;25;8;194;143;1284;1426
+secao;7;7.1;"Grafos Direcionados e Relações Binárias; o Algoritmo de Warshall";46;;;;;1287;
+secao;7;7.2;Caminho de Euler e Circuito Hamiltoniano;38;;;;;1319;
+secao;7;7.3;Caminho Mínimo e Árvore Geradora Mínima;29;;;;;1349;
+secao;7;7.4;Algoritmos de Percurso;36;;;;;1383;
+secao;7;7.5;Pontos de Articulação e Redes de Computadores;12;;;;;1398;
+bloco_final;7;;Revisão + AUTOTESTE + NO COMPUTADOR;;25;8;33;;1410;
+capitulo;8;;Álgebra de Boole e Lógica Computacional;98;15;4;117;85;1427;1511
+secao;8;8.1;Estrutura de Álgebra de Boole;30;;;;;1430;
+secao;8;8.2;Circuitos Lógicos;39;;;;;1449;
+secao;8;8.3;Minimização;29;;;;;1476;
+bloco_final;8;;Revisão + AUTOTESTE + NO COMPUTADOR;;15;4;19;;1497;
+capitulo;9;;Modelagem Aritmética, Computação e Linguagens;207;25;13;245;122;1512;1633
+secao;9;9.1;Estruturas Algébricas;47;;;;;1515;
+secao;9;9.2;Teoria da Codificação;18;;;;;1539;
+secao;9;9.3;Máquinas de Estado Finito;76;;;;;1551;
+secao;9;9.4;Máquinas de Turing;28;;;;;1581;
+secao;9;9.5;Linguagens Formais;38;;;;;1595;
+bloco_final;9;;Revisão + AUTOTESTE + NO COMPUTADOR;;25;13;38;;1611;
+TOTAL;;;Coleção completa;2084;215;85;2384;1623;1;1633
